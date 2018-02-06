@@ -4,6 +4,8 @@ Click [here](https://hanzhi713.github.io/Flowers-Curve) to visit the online draw
 Add some dots. You can click either manually defining the dot parameters or just simply click "Random". 
 Note that there's a gear which you can click and edit the random range for generating a random dot. 
 
+![](/hanzhi713/Flowers-Curve/docs/dots.PNG)
+
 ## Step 2
 Adjust inner circle radius and select things that you want to show. 
 
