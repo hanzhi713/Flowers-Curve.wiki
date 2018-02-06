@@ -7,6 +7,13 @@ Dot distance affects how broad the pattern is.
 | ---- | ---- |
 | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-narrow.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-broad.png) |
 
+# Dot Rotation
+Dot rotation affects the angular distance between curves
+
+| Blue dot rotation: 150° <br/> Green dot rotation: 150° | Blue dot rotation: 150° <br/> Green dot rotation: 75° |
+| ---- | ---- |
+| ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-rot-150.png?raw=true) | ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-rot-75.png?raw=true) |
+
 # Circle Radius
 Usually, there's no need to change the outer circle radius as the canvas size is limited to 640x640 pixels. However, the inner circle radius can significantly affect the pattern. The following graphs were drawn using the same outer circle radius (the default value -- 300). 
 
