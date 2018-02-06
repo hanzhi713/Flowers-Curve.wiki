@@ -15,7 +15,19 @@ Usually, there's no need to change the outer circle radius as the canvas size is
 | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-ir-120.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-ir-110.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-ir-105.png)
 
 Note that If **_r<sub>o</sub>_** is the outer circle radius, **_r<sub>i</sub>_** is the inner circle radius, and **_R_** is the radians which the inner circle must rotate through, then R is
+
 ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/equ.png)
+
+where gcd means the greatest common divisor.
+
+This implies that the greater the greatest common factor between the outer and inner circle radius, the shorter the path which the inner circle will rotate through will be.
+
+# Completeness
+When the gcd between the outer and inner circle radius is small, the drawing may become complicated and less clear (the left figure). In such cases, you may consider to reduce the "completeness" parameter. 
+
+| Completeness: 1 | Completeness: 0.114 |
+| ---- | ---- |
+| ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-completeness-1.png?raw=true) | ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-completeness-0.111.png?raw=true) |
 
 # Drawing Step
 Drawing step affects the quality of the drawing. The smaller the step, the better the quality of the drawing and the longer the drawing time. Normally, the default drawing step is sufficient. If you find that lines become dotted, then you should consider to reduce this parameter. 
@@ -23,6 +35,4 @@ Drawing step affects the quality of the drawing. The smaller the step, the bette
 | Try to reduce step | Good |
 | ---- | ---- |
 | ![](/hanzhi713/Flowers-Curve/blob/master/docs/dotted.PNG?raw=true) | ![](/hanzhi713/Flowers-Curve/blob/master/docs/solid.PNG?raw=true) |
-
-# Completeness
 
