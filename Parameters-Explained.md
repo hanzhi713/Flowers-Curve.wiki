@@ -21,7 +21,7 @@ Usually, there's no need to change the outer circle radius as the canvas size is
 | ---- | ---- | ---- |
 | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-ir-120.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-ir-110.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-ir-105.png)
 
-Note that If **_r<sub>o</sub>_** is the outer circle radius, **_r<sub>i</sub>_** is the inner circle radius, and **_R_** is the radians which the inner circle must rotate through, then R is
+Note that If **_r<sub>o</sub>_** is the outer circle radius, **_r<sub>i</sub>_** is the inner circle radius, and **_R_** is the radians which the inner circle must rotate through to complete the curve, then R is
 
 ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/equ.png)
 
