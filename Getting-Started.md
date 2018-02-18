@@ -1,13 +1,13 @@
 Click [here](https://hanzhi713.github.io/Flowers-Curve) to visit the online drawer.
 
 ## Step 1
-Add some dots. You can click either manually defining the dot parameters or just simply click "Random". Note that there's a gear which you can click and edit the random range for generating a random dot. 
+Add some dots. You can either manually define the dot parameters or just simply click "Random". Note that there's a gear which you can click onto and edit the random range for generating a random dot. 
 
 <img src="https://github.com/hanzhi713/Flowers-Curve/blob/master/docs/dots.PNG?raw=true" width="250px"/>
 
 
 ## Step 2
-Adjust inner circle radius and select things that you want to show. 
+Adjust the inner circle radius and select things that you want to show. 
 
 <img src="https://github.com/hanzhi713/Flowers-Curve/blob/master/docs/circles.PNG?raw=true" width="250px"/>
 
@@ -23,6 +23,6 @@ Find drawing too slow? Try to reduce the value of the "drawing delay".
 <img src="https://github.com/hanzhi713/Flowers-Curve/blob/master/docs/draw.PNG?raw=true" width="90px"/>
 
 ## Finally...
-Save! You can save your configuration for future redraws or export your canvas to a PNG or an animated GIF.
+Save! You can save your configuration for future redraws (as a JSON file) or export your canvas to a PNG or an animated GIF.
 
 <img src="https://github.com/hanzhi713/Flowers-Curve/blob/master/docs/save.PNG?raw=true" width="200px"/>
