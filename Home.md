@@ -1,5 +1,9 @@
 Welcome to the Flowers-Curve wiki!
 
-### 1. [History](https://github.com/hanzhi713/Flowers-Curve/wiki/History)
-### 2. [Getting started](https://github.com/hanzhi713/Flowers-Curve/wiki/Getting-Started)
-### 3. [Drawing parameters](https://github.com/hanzhi713/Flowers-Curve/wiki/Parameters-Explained)
+### [History](https://github.com/hanzhi713/Flowers-Curve/wiki/History)
+### [Getting started](https://github.com/hanzhi713/Flowers-Curve/wiki/Getting-Started)
+### [Drawing parameters](https://github.com/hanzhi713/Flowers-Curve/wiki/Parameters-Explained)
+
+### [繁花曲线的历史](https://github.com/hanzhi713/Flowers-Curve/wiki/%E7%B9%81%E8%8A%B1%E6%9B%B2%E7%BA%BF%E7%9A%84%E5%8E%86%E5%8F%B2)
+### [简单入门]()
+### [绘图参数详解]()
