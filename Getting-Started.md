@@ -23,6 +23,6 @@ Find drawing too slow? Try to reduce the value of the "drawing delay".
 <img src="https://github.com/hanzhi713/Flowers-Curve/blob/master/docs/draw.PNG?raw=true" width="90px"/>
 
 ## Finally...
-Save! You can save your configuration for future redraws (as a JSON file) or export your canvas to a PNG or an animated GIF.
+Save! You can save your configuration for future redraws (as a JSON file) or export your canvas to a PNG or an animated GIF. There're many parameters which you can adjust when exporting to a GIF. You can view the meaning of a parameter by moving your mouse onto it.
 
 <img src="https://github.com/hanzhi713/Flowers-Curve/blob/master/docs/save.PNG?raw=true" width="200px"/>
