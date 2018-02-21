@@ -1,5 +1,14 @@
 ![](/hanzhi713/Flowers-Curve/blob/master/docs/terms.png?raw=true)
 
+# Drawing Direction
+Initially I mistakenly coded the drawer in a way that the rotational directions of the inner circle and the dots are inconsistent. My original mistake made the "petals" pointing inward. I fixed this bug on Feb. 21st, but I keep an option that can replicate my previous mistake. 
+
+| Normal direction | Reverse direction |
+| ---- | ---- |
+| ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/normal-direction.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/reverse-direction.png) |
+
+Note that all pictures afterwards were drawn with direction reversed (as the result of my previous mistake). 
+
 # Dot Distance
 Dot distance affects how broad the pattern is.
 
