@@ -37,7 +37,7 @@ When the gcd between the outer and inner circle radius is small, the drawing may
 | ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-completeness-1.png?raw=true) | ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-completeness-0.111.png?raw=true) |
 
 # Drawing Step
-Drawing step affects the quality of the drawing. The smaller the step, the better the quality of the drawing will be, but the cost is the drawing time. Normally, the default drawing step is sufficient. If you find that lines become dotted, then you should consider to reduce this parameter. 
+Drawing step affects the quality of the drawing. The smaller the step, the better the quality of the drawing will be, but the cost is the drawing time. Normally, the default drawing step (0.005) is sufficient. If you find that lines become dotted, then you should consider to reduce this parameter. 
 
 | Try to reduce step | Good |
 | ---- | ---- |
