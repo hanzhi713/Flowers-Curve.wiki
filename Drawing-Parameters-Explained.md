@@ -1,4 +1,4 @@
-![](/hanzhi713/Flowers-Curve/blob/master/docs/terms.png?raw=true)
+![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/terms.png)
 
 # Drawing Direction
 Initially I mistakenly coded the drawer in a way that the rotational directions of the inner circle and the dots are inconsistent. My original mistake made the "petals" pointing inward. I fixed this bug on Feb. 21st, but I keep an option that can replicate my previous mistake. 
@@ -21,7 +21,7 @@ Dot rotation affects the angular distance between curves
 
 | Blue dot rotation: 150° <br/> Green dot rotation: 150° | Blue dot rotation: 150° <br/> Green dot rotation: 75° |
 | ---- | ---- |
-| ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-rot-150.png?raw=true) | ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-rot-75.png?raw=true) |
+| ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-rot-150.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-rot-75.png) |
 
 # Circle Radius
 Usually, there's no need to change the outer circle radius since the canvas size is limited to 640x640 pixels. However, the inner circle radius can significantly affect the pattern. The following graphs were drawn using the same outer circle radius (the default value -- 300). 
@@ -43,12 +43,12 @@ When the gcd between the outer and inner circle radius is small, the drawing may
 
 | Completeness: 1 | Completeness: 0.114 |
 | ---- | ---- |
-| ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-completeness-1.png?raw=true) | ![](/hanzhi713/Flowers-Curve/blob/master/docs/flowers-curve-completeness-0.111.png?raw=true) |
+| ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-completeness-1.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-completeness-0.111.png) |
 
 # Drawing Step
 Drawing step affects the quality of the drawing. The smaller the step, the better the quality of the drawing will be, but the cost is the drawing time. Normally, the default drawing step (0.005) is sufficient. If you find that lines become dotted, then you should consider to reduce this parameter. 
 
 | Try to reduce step | Good |
 | ---- | ---- |
-| ![](/hanzhi713/Flowers-Curve/blob/master/docs/dotted.PNG?raw=true) | ![](/hanzhi713/Flowers-Curve/blob/master/docs/solid.PNG?raw=true) |
+| ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/dotted.PNG) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/solid.PNG) |
 
