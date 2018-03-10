@@ -7,8 +7,6 @@ Initially I mistakenly coded the drawer in a way that the rotational directions 
 | ---- | ---- |
 | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/normal-direction.png) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/reverse-direction.png) |
 
-Note that all pictures afterwards were drawn with direction reversed (as the result of my previous mistake). 
-
 # Dot Distance
 Dot distance affects how broad the pattern is.
 
@@ -38,7 +36,7 @@ where gcd means the greatest common divisor.
 
 This implies that the greater the greatest common factor between the outer and inner circle radius, the shorter the path which the inner circle will rotate through will be.
 
-Besides, you can enter either a positive or a negative number for the inner circle radius parameter. If it's positive, then the final pattern produced will be a hypotrochoid, otherwise an epitrochoid will be drawn. The following graphs were drawn using 140 as the outer circle radius. 
+Besides, you can enter either a positive or a negative number for the inner circle radius parameter. If it's positive, then the final pattern produced will be a [hypotrochoid](https://en.wikipedia.org/wiki/Hypotrochoid), otherwise an [epitrochoid](https://en.wikipedia.org/wiki/Epitrochoid) will be drawn. The following graphs were drawn using 140 as the outer circle radius. 
 
 | Inner circle radius: 60 <br/> Drawing direction: normal | Inner circle radius: -60 <br/> Drawing direction: normal |
 | ---- | ---- |
