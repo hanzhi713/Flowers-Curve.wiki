@@ -44,7 +44,7 @@ Besides, you can enter either a positive or a negative number for the inner circ
 
 | Inner circle radius: 60 <br/> Drawing direction: reversed | Inner circle radius: -60 <br/> Drawing direction: reversed |
 | ---- | ---- |
-| ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-140-60-reverse.gif) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-140-60-reverse.gif) |
+| ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-140-60-reverse.gif) | ![](https://raw.githubusercontent.com/hanzhi713/Flowers-Curve/master/docs/flowers-curve-140--60-reverse.gif) |
 
 # Completeness
 When the gcd between the outer and inner circle radius is small, the drawing may become complicated and less clear (the left figure). In such cases, you may consider to reduce the "completeness" parameter. 
